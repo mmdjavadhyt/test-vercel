@@ -1,0 +1,26 @@
+{
+  "name": "master-http-relay-vpn-vercel-relay",
+  "private": true,
+  "type": "module",
+  "version": "2.0.1",
+  "description": "Vercel rewrite frontend for an external MasterHttpRelayVPN relay backend.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "relay:dev": "nodemon server.js",
+    "relay:start": "node server.js"
+  },
+  "dependencies": {
+    "@vercel/config": "^0.0.22",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
